@@ -1,0 +1,13 @@
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная работа.csproj.AssemblyReference.cache
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная_работа.Form1.resources
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная_работа.Properties.Resources.resources
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная работа.csproj.GenerateResource.cache
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная работа.csproj.CoreCompileInputs.cache
+C:\Users\student405.IT\Documents\Самостоятельная работа\bin\Debug\Самостоятельная работа.exe.config
+C:\Users\student405.IT\Documents\Самостоятельная работа\bin\Debug\Самостоятельная работа.exe
+C:\Users\student405.IT\Documents\Самостоятельная работа\bin\Debug\Самостоятельная работа.pdb
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная работа.exe
+C:\Users\student405.IT\Documents\Самостоятельная работа\obj\Debug\Самостоятельная работа.pdb
+C:\Users\student405.IT\Documents\Журавлева Яна 273 исп сис\Сам работа программа\obj\Debug\Самостоятельная работа.csproj.AssemblyReference.cache
+C:\Users\student405.IT\Documents\Журавлева Яна 273 исп сис\Сам работа программа\obj\Debug\Самостоятельная работа.exe
+C:\Users\student405.IT\Documents\Журавлева Яна 273 исп сис\Сам работа программа\obj\Debug\Самостоятельная работа.pdb
